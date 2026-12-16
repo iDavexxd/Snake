@@ -1,0 +1,13 @@
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+# Historial local de VS Code
+.history/
+
+# Archivos de workspace de VS Code
+*.code-workspace
