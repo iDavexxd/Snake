@@ -11,3 +11,34 @@
 
 # Archivos de workspace de VS Code
 *.code-workspace
+
+# .NET / C# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Archivos temporales y de usuario de .NET / Visual Studio
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.vs/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publicaciones y resultados de pruebas
+publish/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Caché de OmniSharp / C# Dev Kit (VS Code)
+.omnisharp/
