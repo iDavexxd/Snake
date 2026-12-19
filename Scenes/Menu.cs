@@ -3,6 +3,7 @@ namespace SnakeGame.Scenes;
 using Raylib_cs;
 using System.Numerics;
 using SnakeGame.UIComponents;
+using SnakeGame.SoundEngine;
 
 class Menu : Scene
 {
@@ -24,6 +25,8 @@ class Menu : Scene
         jugar = new("Jugar!",20,screenCenter,textColor,textBGColor);
 
         playButtonHitbox = new(jugar._textPosition,jugar.TextSize);
+
+        SoundManager.PlayMusic("title_screen");
     }
 
     public override void Update()
@@ -43,6 +46,11 @@ class Menu : Scene
         }
 
         if(_jugarColision && Raylib.IsMouseButtonPressed(MouseButton.Left))
+        {
+            Game._changeScene(new GameScene());
+        }
+
+        if (Raylib.IsKeyPressed(KeyboardKey.Enter))
         {
             Game._changeScene(new GameScene());
         }
